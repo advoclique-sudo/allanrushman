@@ -34,8 +34,8 @@ a{color:inherit}
 .eyebrow{display:inline-block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--ouro-escuro)}
 
 /* BOTÃO */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;color:var(--preto);background:var(--grad-ouro);background-size:160% 160%;box-shadow:0 10px 30px rgba(201,164,92,.28);transition:transform .25s ease,box-shadow .25s ease,background-position .5s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(201,164,92,.38);background-position:100% 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;color:#fff;background:linear-gradient(135deg,#2ee06f 0%,#1fb954 100%);box-shadow:0 10px 30px rgba(37,211,102,.35);text-shadow:0 1px 2px rgba(0,0,0,.18);transition:transform .25s ease,box-shadow .25s ease,filter .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(37,211,102,.5);filter:brightness(1.06)}
 .btn svg{width:20px;height:20px;flex:none}
 .btn-nota{display:block;margin-top:12px;font-size:.82rem;color:var(--suave)}
 
@@ -43,7 +43,7 @@ a{color:inherit}
 .hero{position:relative;background:var(--preto);color:#f3ede3;padding:28px 0 80px;overflow:hidden;isolation:isolate;text-align:center;min-height:92vh;display:flex;align-items:center}
 .hero>.wrap{display:flex;flex-direction:column;align-items:center}
 .hero-bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
-.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,20,.82) 0%,rgba(22,19,20,.72) 45%,rgba(22,19,20,.92) 100%)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,20,.84) 0%,rgba(22,19,20,.78) 45%,rgba(22,19,20,.93) 100%)}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 85% 20%,rgba(201,164,92,.16),transparent 70%),radial-gradient(ellipse 60% 50% at 0% 100%,rgba(201,164,92,.08),transparent 70%);z-index:-1}
 .hero-marca{position:absolute;right:-60px;bottom:-40px;width:420px;opacity:.06;z-index:-1;pointer-events:none}
 .hero-topo{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:48px;text-align:left}
@@ -51,7 +51,8 @@ a{color:inherit}
 .hero-topo span{font-family:'Cinzel',serif;font-size:.8rem;letter-spacing:.14em;color:var(--ouro-claro);line-height:1.3}
 .hero .eyebrow{color:var(--ouro);margin-bottom:18px}
 .hero h1{font-size:clamp(2rem,7.4vw,3.6rem);max-width:18ch;color:#fff;margin:0 auto}
-.hero h1 em{font-style:normal;background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{font-style:normal;color:#efd496}
+.hero h1{text-shadow:0 2px 20px rgba(0,0,0,.55)}
 .hero p.sub{margin:22px 0 34px;font-size:clamp(1.02rem,2.6vw,1.15rem);color:#cfc6b8;max-width:56ch;margin-left:auto;margin-right:auto}
 .hero .btn-nota{color:#9c9389}
 .linha-ouro{height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,92,.6),transparent)}
@@ -71,7 +72,7 @@ section{padding:80px 0}
 .card p{font-size:.96rem;color:var(--suave)}
 
 .card-outros{display:flex;flex-direction:column;gap:18px;border-style:dashed;border-color:rgba(143,108,49,.4);background:linear-gradient(135deg,#fff 0%,#fbf7ef 100%)}
-.btn-outros{min-height:48px;font-size:.95rem;padding:0 22px;align-self:flex-start;box-shadow:0 6px 18px rgba(201,164,92,.22)}
+.btn-outros{min-height:48px;font-size:.95rem;padding:0 22px;align-self:flex-start}
 /* CAMINHOS */
 .caminhos{background:var(--grafite);color:#eee6da}
 .caminhos .cab h2{color:#fff}
